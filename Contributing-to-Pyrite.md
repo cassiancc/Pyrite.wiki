@@ -7,6 +7,10 @@ Pyrite uses Architectury to make multi-loader development possible. IntelliJ IDE
 
 Textures can be found under ```common/src/main/resources/assets/pyrite/textures```, translations under ```common/src/main/resources/assets/pyrite/lang```.
 
+To test your changes, click the Run Minecraft Client (Fabric) button in the top right corner (green arrow)
+![image](https://github.com/cassiancc/Pyrite/assets/106419675/27cb5b26-456f-42ed-b258-c7ce9c46c65f)
+
+
 
 ## Translation Status
 - English (en_us): "Default" translation, complete to latest version.
