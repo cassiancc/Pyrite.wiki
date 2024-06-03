@@ -70,7 +70,7 @@
      </p>
     </td>
     <td width='50%'>
-      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/5014bc64-0d35-45ba-82ac-21b6f5806b1f'>
+      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/29dc4c8b1f9fb113f3e1018baed2b3b227ed3796.png'>
     </td>
   </tr>
 
