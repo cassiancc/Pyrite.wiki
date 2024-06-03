@@ -30,12 +30,11 @@
     <td>
       <h1>Dyed Bricks</h1>
       <p>
-        Added in Pyrite 0.13, Torch Levers can be made out of all Vanilla torches and can be used to discreetly activate
-        redstone devices.
+        Added in Pyrite 0.7, Dyed Bricks complement vanilla Bricks with a variety of colours based on the various Dyes.
      </p>
     </td>
     <td width='50%'>
-      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/f717bc89-cfe6-4823-8359-47e6d35c2fed'>
+      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/c27ff0ae6c0d70e533bcd7fe89d6826f5e3cb31a.png'>
     </td>
   </tr>
 
