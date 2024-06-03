@@ -10,7 +10,7 @@
      </p>
     </td>
     <td width='50%'>
-      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/b398ce16409b6da0a6950003dcbb532f0d7445d5.png'>
+      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/2d1e3d5eb9cbc619a64496aa676945d559a4d27b.png'>
     </td>
   </tr>
   <!-- Smooth Stone Bricks -->
@@ -22,7 +22,7 @@
      </p>
     </td>
     <td width='50%'>
-      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/f717bc89-cfe6-4823-8359-47e6d35c2fed'>
+      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/5014bc64-0d35-45ba-82ac-21b6f5806b1f'>
     </td>
   </tr>
   <!-- Dyed Bricks -->
