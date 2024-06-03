@@ -1,11 +1,45 @@
 ## Bricks
 
-### Cobblestone Bricks
-- Introduced in Pyrite 0.2
 
-### Smooth Stone Bricks
+<table>
+  <tr>
+    <td>
+      <h1>Cobblestone Bricks</h1>
+      <p>
+        Added in Pyrite 0.1, Cobblestone Bricks are a great decorative block for both the early game and for texturing builds in the late game.
+     </p>
+    </td>
+    <td width='50%'>
+      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/b398ce16409b6da0a6950003dcbb532f0d7445d5.png'>
+    </td>
+  </tr>
+  <!-- Smooth Stone Bricks -->
+  <tr>
+    <td>
+      <h1>Smooth Stone Bricks</h1>
+      <p>
+        Added in Pyrite 0.11, Smooth Stone Bricks allow for accenting lighter builds with the colours of Smooth Stone.
+     </p>
+    </td>
+    <td width='50%'>
+      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/f717bc89-cfe6-4823-8359-47e6d35c2fed'>
+    </td>
+  </tr>
+  <!-- Dyed Bricks -->
+  <tr>
+    <td>
+      <h1>Dyed Bricks</h1>
+      <p>
+        Added in Pyrite 0.13, Torch Levers can be made out of all Vanilla torches and can be used to discreetly activate
+        redstone devices.
+     </p>
+    </td>
+    <td width='50%'>
+      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/f717bc89-cfe6-4823-8359-47e6d35c2fed'>
+    </td>
+  </tr>
 
-### Dyed Bricks
+</table>
 
 ## Wood Sets
 
