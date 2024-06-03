@@ -1,8 +1,11 @@
 ## Bricks
 
 ### Cobblestone Bricks
+- Introduced in Pyrite 0.2
 
 ### Smooth Stone Bricks
+
+### Dyed Bricks
 
 ## Wood Sets
 
@@ -42,8 +45,31 @@
 
 ### Lapis Set
 
+## Consistency Changes
+
+### Variant Crafting Tables
+![2024-05-29_13 09 06](https://github.com/cassiancc/Pyrite/assets/106419675/4885632b-7eaa-4f40-8e42-133da85d5f1a)
+
+Crafting Tables are available in all Vanilla wood types. Default crafting tables have been renamed to Oak Crafting Tables. If you need a Vanilla crafting table for any reason, you can craft variant crafting tables back into vanilla ones.
+
+### Crafting Changes
+Iron Bars and Iron Trapdoors have had their crafting recipes changed to be more consistent with Pyrite's blocks. Bars can be made with Cut Iron, and Trapdoors with Iron Ingots.
+
+
 ## Other
 
 ### Framed Glass
+- Introduced in Pyrite 0.1
 
-### Torch Levers
+<table>
+ <tr>
+    <th colspan="2">Misc. Features</th>
+  </tr>
+  <tr>
+    <td>
+<h1>Torch Levers</h1>
+Added in Pyrite 0.13, Torch Levers can be made out of all Vanilla torches and can be used to discreetly activate redstone devices.</td>
+    <td width='50%'><img src='https://github.com/cassiancc/Pyrite/assets/106419675/f717bc89-cfe6-4823-8359-47e6d35c2fed'></td>
+  </tr>
+ 
+</table>
