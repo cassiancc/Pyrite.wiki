@@ -2,6 +2,7 @@
 
 
 <table>
+  <!-- Cobblestone Bricks -->
   <tr>
     <td>
       <h1>Cobblestone Bricks</h1>
@@ -42,22 +43,38 @@
 
 ## Wood Sets
 
-### Dyed Wood Sets
 
-### Mushroom Wood Sets
+<table>
+  <!-- Dyed Wood -->
+  <tr>
+    <td>
+      <h1>Dyed Wood Sets</h1>
+      <p>
+        Added in Pyrite 0.2, Pyrite includes a wood set for each of the vanilla Dyes. 
+        These sets include planks, slabs, stairs, crafting tables, 
+        fences, fence gates, doors, trapdoors, pressure plates, and buttons.
+     </p>
+    </td>
+    <td width='50%'>
+      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/fff0f22ae18f9df4e5464b077d73af55a9058a65.png'>
+    </td>
+  </tr>
+  <!-- Mushroom Wood Sets -->
+  <tr>
+    <td>
+      <h1>Mushroom Wood Sets</h1>
+      <p>
+        Added in Pyrite 0.9, Pyrite includes a wood set for Huge Red and Brown Mushrooms. 
+        These sets include planks, slabs, stairs, crafting tables, 
+        fences, fence gates, doors, trapdoors, pressure plates, and buttons.
+     </p>
+    </td>
+    <td width='50%'>
+      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/5014bc64-0d35-45ba-82ac-21b6f5806b1f'>
+    </td>
+  </tr>
 
-## Glow Wood Set
-
-## Dragon Wood Set
-
-## Star Wood Set
-
-### Rose Wood Set
-
-### Poisonous Wood Set
-
-### Nostalgia Wood Set
-
+</table>
 ## Resource Block Sets
 
 ### Iron Set
