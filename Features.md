@@ -70,7 +70,7 @@ can be made with Cut Iron, and Trapdoors with Iron Ingots.
      </p>
     </td>
     <td width='50%'>
-      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/f717bc89-cfe6-4823-8359-47e6d35c2fed'>
+      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/b398ce16409b6da0a6950003dcbb532f0d7445d5.png'>
     </td>
   </tr>
   <tr>
