@@ -272,49 +272,6 @@
 
 </table>
 
-
-## Consistency Changes
-
-<table>
-  <tr>
-    <td>
-      <h1>Variant Crafting Tables</h1>
-      <p>
-        Crafting Tables are available in all Vanilla wood types. Default crafting tables have been renamed to Oak Crafting
-        Tables. If you need a Vanilla crafting table for any reason, you can craft variant crafting tables back into vanilla
-        ones.
-     </p>
-    </td>
-    <td width='50%'>
-      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/4885632b-7eaa-4f40-8e42-133da85d5f1a'>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <h1>Iron Crafting Changes</h1>
-      <p>
-        Iron Bars and Iron Trapdoors have had their crafting recipes changed to be more consistent with Pyrite's blocks. Bars
-        can be made with Cut Iron, and Trapdoors with Iron Ingots.
-     </p>
-    </td>
-    <td width='50%'>
-      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/3ddf449b420c2b3969728072a9dc33a501c683fa.png'>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <h1>Mushroom Stems</h1>
-      <p>
-        Vanilla Mushroom Stems have been replaced with Red and Brown Mushroom Stems. Vanilla Mushroom Stems can be crafted with 4 of either colour of Mushroom Stems.
-     </p>
-    </td>
-    <td width='50%'>
-      <img src=''>
-    </td>
-  </tr>
-
-</table>
-
 ## Other
 
 <table>
@@ -333,12 +290,70 @@
     <td>
       <h1>Torch Levers</h1>
       <p>
-        Added in Pyrite 0.13, Torch Levers can be made out of all Vanilla torches and can be used to discreetly activate
+        Added in Pyrite 0.13, 
+        Torch Levers can be made out of all Vanilla torches and can be used to discreetly activate
         redstone devices.
      </p>
     </td>
     <td width='50%'>
       <img src='https://github.com/cassiancc/Pyrite/assets/106419675/f717bc89-cfe6-4823-8359-47e6d35c2fed'>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h1>Turf Sets</h1>
+      <p>
+        Added in Pyrite 0.11, 
+        Grass, Mycelium, Podzol, and Path blocks can be made into Turf, a six-sided block great for terraforming.
+        Slabs, stairs, and carpets are also included.
+     </p>
+    </td>
+    <td width='50%'>
+      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/ed5ff641112500dec87b3f372f2df44f0aa178a2.png'>
+    </td>
+  </tr>
+
+</table>
+
+
+## Consistency Changes
+
+<table>
+  <tr>
+    <td>
+      <h1>Variant Crafting Tables</h1>
+      <p>
+        Added in Pyrite 0.12, 
+        Crafting Tables are available in all Vanilla wood types. Default crafting tables have been renamed to Oak Crafting
+        Tables. If you need a Vanilla crafting table for any reason, you can craft variant crafting tables back into vanilla
+        ones.
+     </p>
+    </td>
+    <td width='50%'>
+      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/4885632b-7eaa-4f40-8e42-133da85d5f1a'>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h1>Iron Crafting Changes</h1>
+      <p>
+        Iron Bars and Iron Trapdoors have had their crafting recipes changed to be more consistent with Pyrite's blocks. 
+        Bars can be made with Cut Iron, and Trapdoors with Iron Ingots.
+     </p>
+    </td>
+    <td width='50%'>
+      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/3ddf449b420c2b3969728072a9dc33a501c683fa.png'>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h1>Mushroom Stems</h1>
+      <p>
+        Vanilla Mushroom Stems have been replaced with Red and Brown Mushroom Stems. Vanilla Mushroom Stems can be crafted with 4 of either colour of Mushroom Stems.
+     </p>
+    </td>
+    <td width='50%'>
+      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/3ddf449b420c2b3969728072a9dc33a501c683fa.png'>
     </td>
   </tr>
 
