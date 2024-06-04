@@ -39,6 +39,18 @@
       <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/c27ff0ae6c0d70e533bcd7fe89d6826f5e3cb31a.png'>
     </td>
   </tr>
+  <!-- Nether Bricks -->
+  <tr>
+    <td>
+      <h3>More Nether Bricks</h3>
+      <p>
+        Added in Pyrite 0.9, new Charred and Blue Nether Bricks can be used to complement your Nether builds..
+      </p>
+    </td>
+    <td width='50%'>
+      <img src=''>
+    </td>
+  </tr>
 
 </table>
 
