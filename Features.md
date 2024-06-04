@@ -354,6 +354,18 @@
       <img src='https://github.com/cassiancc/Pyrite/assets/106419675/2f34b0a0-a150-4d63-ba37-3604d5917356'>
     </td>
   </tr>
+  <tr>
+    <td>
+      <h3>Flowers</h3>
+      <p>
+        Added in Pyrite 0.11,
+        a variety of flowers removed from the game were added to Pyrite.  
+      </p>
+    </td>
+    <td width='50%'>
+      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/f3f3445088f11b5e973d4d928b3eb28adf16f520.png'>
+    </td>
+  </tr>
 
 </table>
 
