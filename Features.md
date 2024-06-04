@@ -370,7 +370,23 @@
 </table>
 
 
+## Dyed Blocks
 
+
+<table>
+  <tr>
+    <td>
+      <h3>Dyed Lamps </h3>
+      <p>
+        Added in Pyrite 0.8, Glowstone Lamps can be dyed into a variety of colours, including all dyes.
+      </p>
+    </td>
+    <td width='50%'>
+      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/635e34c3f98bd25687c58a3e56fd19d9ec306fcc.png'>
+    </td>
+  </tr>
+
+</table>
 
 
 ## Consistency Changes
