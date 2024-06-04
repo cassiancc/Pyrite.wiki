@@ -298,6 +298,7 @@
 
 </table>
 
+
 ## Other
 
 <table>
@@ -310,7 +311,7 @@
       </p>
     </td>
     <td width='50%'>
-      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/b398ce16409b6da0a6950003dcbb532f0d7445d5.png'>
+      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/a53a4856-34c7-4f0d-b999-6113cf54cb1c'>
     </td>
   </tr>
   <tr>
@@ -336,7 +337,7 @@
       </p>
     </td>
     <td width='50%'>
-      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/ed5ff641112500dec87b3f372f2df44f0aa178a2.png'>
+      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/8de44d6b-13ff-4058-883c-8de05ada3356'>
     </td>
   </tr>
   <tr>
@@ -348,11 +349,14 @@
       </p>
     </td>
     <td width='50%'>
-      <img src=''>
+      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/2f34b0a0-a150-4d63-ba37-3604d5917356'>
     </td>
   </tr>
 
 </table>
+
+
+
 
 
 ## Consistency Changes
@@ -395,7 +399,7 @@
       </p>
     </td>
     <td width='50%'>
-      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/3ddf449b420c2b3969728072a9dc33a501c683fa.png'>
+      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/c9a9fcc9-7162-45af-aef1-399360c5f57e'>
     </td>
   </tr>
 
