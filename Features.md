@@ -75,25 +75,203 @@
   </tr>
 
 </table>
+
 ## Resource Block Sets
 
-### Iron Set
+<table>
+  <!-- Iron Set -->
+  <tr>
+    <td>
+      <h1>Iron Set</h1>
+      <p>
+        Added in Pyrite 0.11, 
+        Iron Blocks can now be made into Cut Iron, Iron Bricks, Chiseled Iron, Iron Pillar, Smooth Iron and Nostalgia Iron blocks. Multiple slab, stair, and wall variants are also included.
+     </p>
+    </td>
+    <td width='50%'>
+      <img src=''>
+    </td>
+  </tr>
+  <!-- Gold Set -->
+  <tr>
+    <td>
+      <h1>Gold Set</h1>
+      <p>
+        Added in Pyrite 0.11, 
+        Gold Blocks can now be made into Cut Gold, Gold Bricks, Chiseled Gold, Gold Pillar, Smooth Gold and Nostalgia Gold blocks, 
+        as well as Gold Bars, Gold Doors, and Gold Trapdoors. Multiple slab, stair, and wall variants are also included.
+     </p> 
+    </td>
+    <td width='50%'>
+      <img src=''>
+    </td>
+  </tr>
+  <!-- Emerald Set -->
+  <tr>
+    <td>
+      <h1>Emerald Set</h1>
+      <p>
+        Added in Pyrite 0.11, 
+        Emerald Blocks can now be made into Cut Emerald, Emerald Bricks, Chiseled Emerald, Emerald Pillar, Smooth Emerald and Nostalgia Emerald blocks, 
+        as well as Emerald Bars, Emerald Doors, Emerald Trapdoors, Emerald Pressure Plates and Emerald Buttons. Multiple slab, stair, and wall variants are also included.
+     </p>
+    </td>
+    <td width='50%'>
+      <img src=''>
+    </td>
+  </tr>
+  <!-- Emerald Set -->
+  <tr>
+    <td>
+      <h1>Lapis Set</h1>
+      <p>
+        Added in Pyrite 0.11, 
+        Lapis Blocks can now be made into Cut Lapis, Lapis Bricks, Chiseled Lapis, Lapis Pillar, Smooth Lapis and Nostalgia Lapis blocks, 
+        as well as Lapis Bars, Lapis Doors, Lapis Trapdoors, Lapis Pressure Plates and Lapis Buttons. Multiple slab, stair, and wall variants are also included.
+     </p>
+    </td>
+    <td width='50%'>
+      <img src=''>
+    </td>
+  </tr>
+  <!-- Redstone Set -->
+  <tr>
+    <td>
+      <h1>Redstone Set</h1>
+      <p>
+        Added in Pyrite 0.11, 
+        Redstone Blocks can now be made into Cut Redstone, Redstone Bricks, Chiseled Redstone, Redstone Pillar, Smooth Redstone and Nostalgia Redstone blocks, 
+        as well as Redstone Bars, Redstone Doors, Redstone Trapdoors, Redstone Pressure Plates and Redstone Buttons. Most Redstone blocks also provide power. Multiple slab, stair, and wall variants are also included.
+     </p>
+    </td>
+    <td width='50%'>
+      <img src=''>
+    </td>
+  </tr>
+  <!-- Diamond Set -->
+  <tr>
+    <td>
+      <h1>Diamond Set</h1>
+      <p>
+        Added in Pyrite 0.11, 
+        Diamond Blocks can now be made into Cut Diamond, Diamond Bricks, Chiseled Diamond, Diamond Pillar, Smooth Diamond and Nostalgia Diamond blocks, 
+        as well as Diamond Bars, Diamond Doors, Diamond Trapdoors, Diamond Pressure Plates and Diamond Buttons. Multiple slab, stair, and wall variants are also included.
+     </p>
+    </td>
+    <td width='50%'>
+      <img src=''>
+    </td>
+  </tr>
+  <!-- Netherite Set -->
+  <tr>
+    <td>
+      <h1>Netherite Set</h1>
+      <p>
+        Added in Pyrite 0.11, 
+        Netherite Blocks can now be made into Cut Netherite, Netherite Bricks, Chiseled Netherite, Netherite Pillar, Smooth Netherite and Nostalgia Netherite blocks, 
+        as well as Netherite Bars, Netherite Doors, Netherite Trapdoors, Netherite Pressure Plates and Netherite Buttons. Multiple slab, stair, and wall variants are also included.
+     </p>
+    </td>
+    <td width='50%'>
+      <img src=''>
+    </td>
+  </tr>
+ <!-- Quartz Set -->
+ <tr>
+  <td>
+    <h1>Quartz Set</h1>
+    <p>
+      Added in Pyrite 0.11, 
+      Quartz Blocks can now be made into Cut Quartz, Quartz Bricks, and Nostalgia Quartz blocks, 
+      as well as Quartz Bars, Quartz Doors, Quartz Trapdoors, Quartz Pressure Plates and Quartz Buttons. Multiple slab, stair, and wall variants are also included.
+   </p>
+  </td>
+  <td width='50%'>
+    <img src=''>
+  </td>
+</tr>
+ <!-- Amethyst Set -->
+ <tr>
+  <td>
+    <h1>Amethyst Set</h1>
+    <p>
+      Added in Pyrite 0.11, 
+      Amethyst Blocks can now be made into Cut Amethyst, Amethyst Bricks, Chiseled Amethyst, Amethyst Pillar, Smooth Amethyst and Nostalgia Amethyst blocks, 
+      as well as Amethyst Bars, Amethyst Doors, Amethyst Trapdoors, Amethyst Pressure Plates and Amethyst Buttons. Multiple slab, stair, and wall variants are also included.
+   </p>
+  </td>
+  <td width='50%'>
+    <img src=''>
+  </td>
+</tr>
 
-### Gold Set
+ <!-- Copper Set -->
+ <tr>
+  <td>
+    <h1>Copper Set</h1>
+    <p>
+      Added in Pyrite 0.11, 
+      Copper Blocks can now be made into Copper Bricks, Copper Pillar, Smooth Copper and Nostalgia Copper blocks, 
+      as well as Copper Bars, Copper Pressure Plates and Copper Buttons. Multiple slab, stair, and wall variants are also included. 
+      Copper Doors, Copper Trapdoors, and Chiseled Copper are also included before in versions below 1.21.
+   </p>
+  </td>
+  <td width='50%'>
+    <img src=''>
+  </td>
+</tr>
 
-### Diamond Set
+ <!-- Copper Set -->
+ <tr>
+  <td>
+    <h1>Exposed Copper Set</h1>
+    <p>
+      Added in Pyrite 0.11, 
+      Exposed Blocks can now be made into Exposed Copper Bricks, Exposed Copper Pillar, Smooth Exposed Copper and Nostalgia Exposed Copper blocks, 
+      as well as Exposed Copper Bars, Exposed Copper Pressure Plates and Exposed Copper Buttons. Multiple slab, stair, and wall variants are also included. 
+      Exposed Copper Doors, Exposed Copper Trapdoors, and Chiseled Exposed Copper are also included before in versions below 1.21.
+   </p>
+  </td>
+  <td width='50%'>
+    <img src=''>
+  </td>
+</tr>
 
-### Netherite Set
+ <!-- Copper Set -->
+ <tr>
+  <td>
+    <h1>Weathered Copper Set</h1>
+    <p>
+      Added in Pyrite 0.11, 
+      Weathered Blocks can now be made into Weathered Copper Bricks, Weathered Copper Pillar, Smooth Weathered Copper and Nostalgia Weathered Copper blocks, 
+      as well as Weathered Copper Bars, Weathered Copper Pressure Plates and Weathered Copper Buttons. Multiple slab, stair, and wall variants are also included. 
+      Weathered Copper Doors, Weathered Copper Trapdoors, and Chiseled Weathered Copper are also included before in versions below 1.21.
+   </p>
+  </td>
+  <td width='50%'>
+    <img src=''>
+  </td>
+</tr>
 
-### Redstone Set
+ <!--Oxidized Copper Set -->
+ <tr>
+  <td>
+    <h1>Oxidized Copper Set</h1>
+    <p>
+      Added in Pyrite 0.11, 
+      Copper Blocks can now be made into Oxidized Copper Bricks, Oxidized Copper Pillar, Smooth Oxidized Copper and Nostalgia Oxidized Copper blocks, 
+      as well as Oxidized Copper Bars, Oxidized Copper Pressure Plates and Oxidized Copper Buttons. Multiple slab, stair, and wall variants are also included. 
+      Oxidized Copper Doors, Oxidized Copper Trapdoors, and Chiseled Oxidized Copper are also included before in versions below 1.21.
+   </p>
+  </td>
+  <td width='50%'>
+    <img src=''>
+  </td>
+</tr>
 
-### Quartz Set
 
-### Copper Set
+</table>
 
-### Amethyst Set
-
-### Lapis Set
 
 ## Consistency Changes
 
