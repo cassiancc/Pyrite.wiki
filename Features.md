@@ -77,6 +77,8 @@
 
 </table>
 
+
+
 ## Resource Block Sets
 
 <table>
@@ -91,7 +93,7 @@
       </p>
     </td>
     <td width='50%'>
-      <img src=''>
+      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/2c44e8af-7aba-418a-a2b5-167bface01ca'>
     </td>
   </tr>
   <!-- Gold Set -->
@@ -106,7 +108,7 @@
       </p>
     </td>
     <td width='50%'>
-      <img src=''>
+      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/f08708de-f00c-4bc5-8539-96d90f1b89c2'>
     </td>
   </tr>
   <!-- Emerald Set -->
@@ -122,10 +124,10 @@
       </p>
     </td>
     <td width='50%'>
-      <img src=''>
+      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/2e26b0d9-ce9c-480c-a057-f7507da4d45c'>
     </td>
   </tr>
-  <!-- Emerald Set -->
+  <!-- Lapis Set -->
   <tr>
     <td>
       <h1>Lapis Set</h1>
@@ -138,7 +140,7 @@
       </p>
     </td>
     <td width='50%'>
-      <img src=''>
+      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/0c8ce817-ca46-4f67-80b1-571f927ffed6'>
     </td>
   </tr>
   <!-- Redstone Set -->
@@ -154,7 +156,7 @@
       </p>
     </td>
     <td width='50%'>
-      <img src=''>
+      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/3cb427cc-3366-4663-9f75-44d46e54b4a8'>
     </td>
   </tr>
   <!-- Diamond Set -->
@@ -170,7 +172,7 @@
       </p>
     </td>
     <td width='50%'>
-      <img src=''>
+      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/a58be338-1332-4cc6-9573-8c3b82e2c763'>
     </td>
   </tr>
   <!-- Netherite Set -->
@@ -186,7 +188,7 @@
       </p>
     </td>
     <td width='50%'>
-      <img src=''>
+      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/5e92ab0f-6a4e-4a12-b8c1-1e27f74a6749'>
     </td>
   </tr>
   <!-- Quartz Set -->
@@ -201,7 +203,7 @@
       </p>
     </td>
     <td width='50%'>
-      <img src=''>
+      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/86809abe-184a-4b7b-9866-e2cd682815fa'>
     </td>
   </tr>
   <!-- Amethyst Set -->
@@ -217,7 +219,7 @@
       </p>
     </td>
     <td width='50%'>
-      <img src=''>
+      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/b2c096a5-0307-41a7-977e-ab1a56a18baf'>
     </td>
   </tr>
 
@@ -234,7 +236,7 @@
       </p>
     </td>
     <td width='50%'>
-      <img src=''>
+      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/e0573ef3-32ff-4e0f-b774-fb165f8e52c4'>
     </td>
   </tr>
 
@@ -253,7 +255,7 @@
       </p>
     </td>
     <td width='50%'>
-      <img src=''>
+      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/54ce06f9-3924-402a-a9ce-167ce337dbd5'>
     </td>
   </tr>
 
@@ -272,7 +274,7 @@
       </p>
     </td>
     <td width='50%'>
-      <img src=''>
+      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/14827107-5d4c-4b37-b0ce-c9258aea39d9'>
     </td>
   </tr>
 
@@ -291,7 +293,7 @@
       </p>
     </td>
     <td width='50%'>
-      <img src=''>
+      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/2366a44c-8999-4c9e-8d82-b6c0298b4f95'>
     </td>
   </tr>
 
@@ -404,3 +406,7 @@
   </tr>
 
 </table>
+
+
+## Credits
+The world ['Vault 66'](https://www.planetminecraft.com/project/vault-66-fallout-bunker/) by lastPechkin was used for some screenshots.
