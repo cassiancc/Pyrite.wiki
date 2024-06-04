@@ -311,6 +311,16 @@
     <td width='50%'>
       <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/ed5ff641112500dec87b3f372f2df44f0aa178a2.png'>
     </td>
+    <td>
+      <h1>Wall Gates</h1>
+      <p>
+        Added in Pyrite 0.7, 
+        every Vanilla Wall block can now be made into a corresponding Wall Gate. Like Fence Gates, but for Walls!
+     </p>
+    </td>
+    <td width='50%'>
+      <img src=''>
+    </td>
   </tr>
 
 </table>
