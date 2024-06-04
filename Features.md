@@ -275,17 +275,45 @@
 
 ## Consistency Changes
 
-### Variant Crafting Tables
-![2024-05-29_13 09 06](https://github.com/cassiancc/Pyrite/assets/106419675/4885632b-7eaa-4f40-8e42-133da85d5f1a)
+<table>
+  <tr>
+    <td>
+      <h1>Variant Crafting Tables</h1>
+      <p>
+        Crafting Tables are available in all Vanilla wood types. Default crafting tables have been renamed to Oak Crafting
+        Tables. If you need a Vanilla crafting table for any reason, you can craft variant crafting tables back into vanilla
+        ones.
+     </p>
+    </td>
+    <td width='50%'>
+      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/4885632b-7eaa-4f40-8e42-133da85d5f1a'>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h1>Iron Crafting Changes</h1>
+      <p>
+        Iron Bars and Iron Trapdoors have had their crafting recipes changed to be more consistent with Pyrite's blocks. Bars
+        can be made with Cut Iron, and Trapdoors with Iron Ingots.
+     </p>
+    </td>
+    <td width='50%'>
+      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/3ddf449b420c2b3969728072a9dc33a501c683fa.png'>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h1>Mushroom Stems</h1>
+      <p>
+        Vanilla Mushroom Stems have been replaced with Red and Brown Mushroom Stems. Vanilla Mushroom Stems can be crafted with 4 of either colour of Mushroom Stems.
+     </p>
+    </td>
+    <td width='50%'>
+      <img src=''>
+    </td>
+  </tr>
 
-Crafting Tables are available in all Vanilla wood types. Default crafting tables have been renamed to Oak Crafting
-Tables. If you need a Vanilla crafting table for any reason, you can craft variant crafting tables back into vanilla
-ones.
-
-### Crafting Changes
-Iron Bars and Iron Trapdoors have had their crafting recipes changed to be more consistent with Pyrite's blocks. Bars
-can be made with Cut Iron, and Trapdoors with Iron Ingots.
-
+</table>
 
 ## Other
 
