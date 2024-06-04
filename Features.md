@@ -5,7 +5,7 @@
   <!-- Cobblestone Bricks -->
   <tr>
     <td>
-      <h1>Cobblestone Bricks</h1>
+      <h3>Cobblestone Bricks</h3>
       <p>
         Added in Pyrite 0.1, Cobblestone Bricks are a great decorative block for both the early game and for texturing
         builds in the late game.
@@ -18,7 +18,7 @@
   <!-- Smooth Stone Bricks -->
   <tr>
     <td>
-      <h1>Smooth Stone Bricks</h1>
+      <h3>Smooth Stone Bricks</h3>
       <p>
         Added in Pyrite 0.11, Smooth Stone Bricks allow for accenting lighter builds with the colours of Smooth Stone.
       </p>
@@ -30,7 +30,7 @@
   <!-- Dyed Bricks -->
   <tr>
     <td>
-      <h1>Dyed Bricks</h1>
+      <h3>Dyed Bricks</h3>
       <p>
         Added in Pyrite 0.7, Dyed Bricks complement vanilla Bricks with a variety of colours based on the various Dyes.
       </p>
@@ -49,7 +49,7 @@
   <!-- Dyed Wood -->
   <tr>
     <td>
-      <h1>Dyed Wood Sets</h1>
+      <h3>Dyed Wood Sets</h3>
       <p>
         Added in Pyrite 0.2, Pyrite includes a wood set for each of the vanilla Dyes.
         These sets include planks, slabs, stairs, crafting tables,
@@ -63,7 +63,7 @@
   <!-- Mushroom Wood Sets -->
   <tr>
     <td>
-      <h1>Mushroom Wood Sets</h1>
+      <h3>Mushroom Wood Sets</h3>
       <p>
         Added in Pyrite 0.9, Pyrite includes a wood set for Huge Red and Brown Mushrooms.
         These sets include planks, slabs, stairs, crafting tables,
@@ -85,7 +85,7 @@
   <!-- Iron Set -->
   <tr>
     <td>
-      <h1>Iron Set</h1>
+      <h3>Iron Set</h3>
       <p>
         Added in Pyrite 0.11,
         Iron Blocks can now be made into Cut Iron, Iron Bricks, Chiseled Iron, Iron Pillar, Smooth Iron and Nostalgia
@@ -99,7 +99,7 @@
   <!-- Gold Set -->
   <tr>
     <td>
-      <h1>Gold Set</h1>
+      <h3>Gold Set</h3>
       <p>
         Added in Pyrite 0.11,
         Gold Blocks can now be made into Cut Gold, Gold Bricks, Chiseled Gold, Gold Pillar, Smooth Gold and Nostalgia
@@ -114,7 +114,7 @@
   <!-- Emerald Set -->
   <tr>
     <td>
-      <h1>Emerald Set</h1>
+      <h3>Emerald Set</h3>
       <p>
         Added in Pyrite 0.11,
         Emerald Blocks can now be made into Cut Emerald, Emerald Bricks, Chiseled Emerald, Emerald Pillar, Smooth
@@ -130,7 +130,7 @@
   <!-- Lapis Set -->
   <tr>
     <td>
-      <h1>Lapis Set</h1>
+      <h3>Lapis Set</h3>
       <p>
         Added in Pyrite 0.11,
         Lapis Blocks can now be made into Cut Lapis, Lapis Bricks, Chiseled Lapis, Lapis Pillar, Smooth Lapis and
@@ -146,7 +146,7 @@
   <!-- Redstone Set -->
   <tr>
     <td>
-      <h1>Redstone Set</h1>
+      <h3>Redstone Set</h3>
       <p>
         Added in Pyrite 0.11,
         Redstone Blocks can now be made into Cut Redstone, Redstone Bricks, Chiseled Redstone, Redstone Pillar, Smooth
@@ -162,7 +162,7 @@
   <!-- Diamond Set -->
   <tr>
     <td>
-      <h1>Diamond Set</h1>
+      <h3>Diamond Set</h3>
       <p>
         Added in Pyrite 0.11,
         Diamond Blocks can now be made into Cut Diamond, Diamond Bricks, Chiseled Diamond, Diamond Pillar, Smooth
@@ -178,7 +178,7 @@
   <!-- Netherite Set -->
   <tr>
     <td>
-      <h1>Netherite Set</h1>
+      <h3>Netherite Set</h3>
       <p>
         Added in Pyrite 0.11,
         Netherite Blocks can now be made into Cut Netherite, Netherite Bricks, Chiseled Netherite, Netherite Pillar,
@@ -194,7 +194,7 @@
   <!-- Quartz Set -->
   <tr>
     <td>
-      <h1>Quartz Set</h1>
+      <h3>Quartz Set</h3>
       <p>
         Added in Pyrite 0.11,
         Quartz Blocks can now be made into Cut Quartz, Quartz Bricks, and Nostalgia Quartz blocks,
@@ -209,7 +209,7 @@
   <!-- Amethyst Set -->
   <tr>
     <td>
-      <h1>Amethyst Set</h1>
+      <h3>Amethyst Set</h3>
       <p>
         Added in Pyrite 0.11,
         Amethyst Blocks can now be made into Cut Amethyst, Amethyst Bricks, Chiseled Amethyst, Amethyst Pillar, Smooth
@@ -226,7 +226,7 @@
   <!-- Copper Set -->
   <tr>
     <td>
-      <h1>Copper Set</h1>
+      <h3>Copper Set</h3>
       <p>
         Added in Pyrite 0.11,
         Copper Blocks can now be made into Copper Bricks, Copper Pillar, Smooth Copper and Nostalgia Copper blocks,
@@ -243,7 +243,7 @@
   <!-- Copper Set -->
   <tr>
     <td>
-      <h1>Exposed Copper Set</h1>
+      <h3>Exposed Copper Set</h3>
       <p>
         Added in Pyrite 0.11,
         Exposed Blocks can now be made into Exposed Copper Bricks, Exposed Copper Pillar, Smooth Exposed Copper and
@@ -262,7 +262,7 @@
   <!-- Copper Set -->
   <tr>
     <td>
-      <h1>Weathered Copper Set</h1>
+      <h3>Weathered Copper Set</h3>
       <p>
         Added in Pyrite 0.11,
         Weathered Blocks can now be made into Weathered Copper Bricks, Weathered Copper Pillar, Smooth Weathered Copper
@@ -281,7 +281,7 @@
   <!--Oxidized Copper Set -->
   <tr>
     <td>
-      <h1>Oxidized Copper Set</h1>
+      <h3>Oxidized Copper Set</h3>
       <p>
         Added in Pyrite 0.11,
         Copper Blocks can now be made into Oxidized Copper Bricks, Oxidized Copper Pillar, Smooth Oxidized Copper and
@@ -306,7 +306,7 @@
 <table>
   <tr>
     <td>
-      <h1>Framed Glass</h1>
+      <h3>Framed Glass</h3>
       <p>
         Added in Pyrite 0.1, Framed Glass is an elegant decorative block that can be used in a variety of builds. A
         Glass Pane variant is also included.
@@ -318,7 +318,7 @@
   </tr>
   <tr>
     <td>
-      <h1>Torch Levers</h1>
+      <h3>Torch Levers</h3>
       <p>
         Added in Pyrite 0.13,
         Torch Levers can be made out of all Vanilla torches and can be used to discreetly activate
@@ -331,7 +331,7 @@
   </tr>
   <tr>
     <td>
-      <h1>Turf Sets</h1>
+      <h3>Turf Sets</h3>
       <p>
         Added in Pyrite 0.11,
         Grass, Mycelium, Podzol, and Path blocks can be made into Turf, a six-sided block great for terraforming.
@@ -344,7 +344,7 @@
   </tr>
   <tr>
     <td>
-      <h1>Wall Gates</h1>
+      <h3>Wall Gates</h3>
       <p>
         Added in Pyrite 0.7,
         every Vanilla Wall block can now be made into a corresponding Wall Gate. Like Fence Gates, but for Walls!
@@ -366,7 +366,7 @@
 <table>
   <tr>
     <td>
-      <h1>Variant Crafting Tables</h1>
+      <h3>Variant Crafting Tables</h3>
       <p>
         Added in Pyrite 0.12,
         Crafting Tables are available in all Vanilla wood types. Default crafting tables have been renamed to Oak
@@ -382,7 +382,7 @@
   </tr>
   <tr>
     <td>
-      <h1>Iron Crafting Changes</h1>
+      <h3>Iron Crafting Changes</h3>
       <p>
         Iron Bars and Iron Trapdoors have had their crafting recipes changed to be more consistent with Pyrite's blocks.
         Bars can be made with Cut Iron, and Trapdoors with Iron Ingots.
@@ -394,7 +394,7 @@
   </tr>
   <tr>
     <td>
-      <h1>Mushroom Stems</h1>
+      <h3>Mushroom Stems</h3>
       <p>
         Vanilla Mushroom Stems have been replaced with Red and Brown Mushroom Stems. Vanilla Mushroom Stems can be
         crafted with 4 of either colour of Mushroom Stems.
