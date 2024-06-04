@@ -1,0 +1,1 @@
+Pyrite is available for Minecraft Fabric and Forge 1.19.2, 1.20.1, 1.20.6, and 1.21 on [Modrinth](https://modrinth.com/mod/pyrite).
