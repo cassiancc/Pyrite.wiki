@@ -86,6 +86,98 @@
       <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/29dc4c8b1f9fb113f3e1018baed2b3b227ed3796.png'>
     </td>
   </tr>
+  <!-- Modded Wood Sets -->
+  <tr>
+    <td>
+      <h3>Glow Wood Set</h3>
+      <p>
+        Added in Pyrite 0.7, Pyrite includes a wood set for Glow Ink.
+        These sets include planks, slabs, stairs, crafting tables,
+        fences, fence gates, doors, trapdoors, pressure plates, and buttons.
+      </p>
+    </td>
+    <td width='50%'>
+      <img src=''>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h3>Dragon Wood Set</h3>
+      <p>
+        Added in Pyrite 0.7, Pyrite includes a wood set for Dragon's Breath.
+        These sets include planks, slabs, stairs, crafting tables,
+        fences, fence gates, doors, trapdoors, pressure plates, and buttons.
+      </p>
+    </td>
+    <td width='50%'>
+      <img src=''>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h3>Nether Star Wood Set</h3>
+      <p>
+        Added in Pyrite 0.7, Pyrite includes a wood set for the Nether Star.
+        These sets include planks, slabs, stairs, crafting tables,
+        fences, fence gates, doors, trapdoors, pressure plates, and buttons.
+      </p>
+    </td>
+    <td width='50%'>
+      <img src=''>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h3>Honey Wood Set</h3>
+      <p>
+        Added in Pyrite 0.7, Pyrite includes a wood set for Honey.
+        These sets include planks, slabs, stairs, crafting tables,
+        fences, fence gates, doors, trapdoors, pressure plates, and buttons.
+      </p>
+    </td>
+    <td width='50%'>
+      <img src=''>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h3>Rose Wood Set</h3>
+      <p>
+        Added in Pyrite 0.7, Pyrite includes a wood set for the new Rose Dye.
+        These sets include planks, slabs, stairs, crafting tables,
+        fences, fence gates, doors, trapdoors, pressure plates, and buttons.
+      </p>
+    </td>
+    <td width='50%'>
+      <img src=''>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h3>Nostalgia Wood Set</h3>
+      <p>
+        Added in Pyrite 0.7, Pyrite includes a wood set for the new Nostalgia Dye.
+        These sets include planks, slabs, stairs, crafting tables,
+        fences, fence gates, doors, trapdoors, pressure plates, and buttons.
+      </p>
+    </td>
+    <td width='50%'>
+      <img src=''>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h3>Poisonous Wood Set</h3>
+      <p>
+        Added in Pyrite 0.7, Pyrite includes a wood set for the Poisonous Potato, based off 24w14potato.
+        These sets include planks, slabs, stairs, crafting tables,
+        fences, fence gates, doors, trapdoors, pressure plates, and buttons.
+      </p>
+    </td>
+    <td width='50%'>
+      <img src=''>
+    </td>
+  </tr>
 
 </table>
 
