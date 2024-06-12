@@ -38,6 +38,18 @@
     <td width='50%'>
       <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/c27ff0ae6c0d70e533bcd7fe89d6826f5e3cb31a.png'>
     </td>
+    <!-- Dyed Bricks -->
+  <tr>
+    <td>
+      <h3>Dyed Terracotta Bricks</h3>
+      <p>
+        Added in Pyrite 0.14, Dyed Terracotta Bricks complement vanilla Terracotta with a variety of colours based on the various Dyes.
+      </p>
+    </td>
+    <td width='50%'>
+      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/c27ff0ae6c0d70e533bcd7fe89d6826f5e3cb31a.png'>
+    </td>
+  </tr>
   </tr>
   <!-- Nether Bricks -->
   <tr>
@@ -489,6 +501,28 @@
       <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/635e34c3f98bd25687c58a3e56fd19d9ec306fcc.png'>
     </td>
   </tr>
+  <tr>
+    <td>
+      <h3>Dyed Torches </h3>
+      <p>
+        Added in Pyrite 0.14, Torches can be dyed into a variety of colours, including all dyes.
+      </p>
+    </td>
+    <td width='50%'>
+      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/635e34c3f98bd25687c58a3e56fd19d9ec306fcc.png'>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h3>Dyed Framed Glass </h3>
+      <p>
+        Added in Pyrite 0.14, Framed Glass can be dyed into a variety of colours, including all dyes.
+      </p>
+    </td>
+    <td width='50%'>
+      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/635e34c3f98bd25687c58a3e56fd19d9ec306fcc.png'>
+    </td>
+  </tr>
 
 </table>
 
@@ -521,7 +555,7 @@
       </p>
     </td>
     <td width='50%'>
-      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/3ddf449b420c2b3969728072a9dc33a501c683fa.png'>
+      <img src='https://github.com/cassiancc/Pyrite/assets/106419675/2c44e8af-7aba-418a-a2b5-167bface01ca'>
     </td>
   </tr>
   <tr>
