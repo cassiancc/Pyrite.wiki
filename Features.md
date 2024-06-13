@@ -520,7 +520,7 @@
       </p>
     </td>
     <td width='50%'>
-      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/635e34c3f98bd25687c58a3e56fd19d9ec306fcc.png'>
+      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/5bc4da8aa54351785fce22819c6cc06e321caf5e.png'>
     </td>
   </tr>
 
