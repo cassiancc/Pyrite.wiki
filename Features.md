@@ -47,7 +47,7 @@
       </p>
     </td>
     <td width='50%'>
-      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/c27ff0ae6c0d70e533bcd7fe89d6826f5e3cb31a.png'>
+      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/5bc4da8aa54351785fce22819c6cc06e321caf5e.png'>
     </td>
   </tr>
   </tr>
@@ -509,7 +509,7 @@
       </p>
     </td>
     <td width='50%'>
-      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/635e34c3f98bd25687c58a3e56fd19d9ec306fcc.png'>
+      <img src='https://cdn.modrinth.com/data/qO4ozPoe/images/c125e326705eca5bf9f3c1867688dab16e6382b3.png'>
     </td>
   </tr>
   <tr>
