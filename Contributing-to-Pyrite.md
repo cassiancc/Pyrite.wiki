@@ -1,4 +1,4 @@
-Pyrite is available on GitHub under the open source MIT license. If you are interested in helping to make Pyrite better, through improved textures, translations, or bugfixes, you can submit a Pull Request through GitHub. For ease of merging, all forks should focus on the current primary version of Pyrite, 1.20.1.
+Pyrite is available on GitHub under the open source MIT license. If you are interested in helping to make Pyrite better, through improved textures, translations, or bugfixes, you can submit a Pull Request through GitHub. For ease of merging, all forks should focus on the current primary version of Pyrite, 1.21.1.
 
 ## Building Pyrite
 Pyrite uses Architectury to make multi-loader development possible. IntelliJ IDEA is recommended to edit and contribute to the mod. After installing IDEA, click Get From VCS, and paste in the link to Pyrite's GitHub Repository,
